@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T20:35:05+09:00",
+  "updated_at": "2026-12-03T03:02:24+09:00",
   "stocks": [
     {
       "id": "inpex",
@@ -15,8 +15,8 @@
       "value": 3481.0,
       "change": 81.0,
       "change_pct": 2.38,
-      "week_pct": 6.98,
-      "month_pct": -14.37,
+      "week_pct": 5.9,
+      "month_pct": -14.13,
       "history": [
         {
           "date": "2026-10-19",
@@ -154,8 +154,8 @@
       "value": 8719.0,
       "change": -267.0,
       "change_pct": -2.97,
-      "week_pct": 0.73,
-      "month_pct": 5.19,
+      "week_pct": -4.0,
+      "month_pct": 6.99,
       "history": [
         {
           "date": "2026-10-19",
@@ -293,8 +293,8 @@
       "value": 1126.0,
       "change": -32.0,
       "change_pct": -2.76,
-      "week_pct": 8.84,
-      "month_pct": 0.36,
+      "week_pct": -4.41,
+      "month_pct": 3.11,
       "history": [
         {
           "date": "2026-10-19",
@@ -432,8 +432,8 @@
       "value": 702.0,
       "change": 2.5,
       "change_pct": 0.36,
-      "week_pct": 4.67,
-      "month_pct": 6.93,
+      "week_pct": 3.24,
+      "month_pct": 6.8,
       "history": [
         {
           "date": "2026-10-19",
@@ -571,8 +571,8 @@
       "value": 4808.0,
       "change": 52.0,
       "change_pct": 1.09,
-      "week_pct": 5.51,
-      "month_pct": -3.96,
+      "week_pct": 4.64,
+      "month_pct": -2.22,
       "history": [
         {
           "date": "2026-10-19",
@@ -710,8 +710,8 @@
       "value": 8017.0,
       "change": -20.0,
       "change_pct": -0.25,
-      "week_pct": 2.04,
-      "month_pct": -6.38,
+      "week_pct": -2.4,
+      "month_pct": -5.2,
       "history": [
         {
           "date": "2026-10-19",
@@ -849,7 +849,7 @@
       "value": 216.0,
       "change": 3.0,
       "change_pct": 1.41,
-      "week_pct": 3.35,
+      "week_pct": 4.35,
       "month_pct": -5.26,
       "history": [
         {
