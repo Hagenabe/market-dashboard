@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T07:00:48+09:00",
+  "updated_at": "2026-12-04T20:28:05+09:00",
   "indicators": [
     {
       "id": "sp500",
@@ -9,8 +9,8 @@
       "value": 7405.98,
       "change": 4.7202,
       "change_pct": 0.06,
-      "week_pct": 3.11,
-      "month_pct": -2.15,
+      "week_pct": 1.49,
+      "month_pct": -3.68,
       "history": [
         {
           "date": "2026-10-22",
@@ -139,11 +139,11 @@
       "name": "NASDAQ 100",
       "name_ja": "NASDAQ 100",
       "category": "equity",
-      "value": 27610.9922,
-      "change": 243.4316,
+      "value": 27610.9902,
+      "change": 243.4297,
       "change_pct": 0.89,
-      "week_pct": 6.0,
-      "month_pct": -2.02,
+      "week_pct": 3.31,
+      "month_pct": -2.91,
       "history": [
         {
           "date": "2026-10-22",
@@ -263,7 +263,7 @@
         },
         {
           "date": "2026-12-03",
-          "close": 27610.9922
+          "close": 27610.9902
         }
       ]
     },
@@ -276,8 +276,8 @@
       "value": 153.35,
       "change": 0.25,
       "change_pct": 0.16,
-      "week_pct": 3.61,
-      "month_pct": -1.62,
+      "week_pct": 1.84,
+      "month_pct": -3.24,
       "history": [
         {
           "date": "2026-10-22",
@@ -406,20 +406,12 @@
       "name": "Nikkei 225",
       "name_ja": "日経平均",
       "category": "equity",
-      "value": 60632.7305,
-      "change": 276.8789,
-      "change_pct": 0.46,
-      "week_pct": 3.27,
-      "month_pct": -2.5,
+      "value": 59944.7305,
+      "change": -1665.168,
+      "change_pct": -2.7,
+      "week_pct": 2.1,
+      "month_pct": -3.61,
       "history": [
-        {
-          "date": "2026-10-20",
-          "close": 64075.4219
-        },
-        {
-          "date": "2026-10-21",
-          "close": 64621.2383
-        },
         {
           "date": "2026-10-22",
           "close": 62907.8398
@@ -531,6 +523,14 @@
         {
           "date": "2026-12-02",
           "close": 60632.7305
+        },
+        {
+          "date": "2026-12-03",
+          "close": 61609.8984
+        },
+        {
+          "date": "2026-12-04",
+          "close": 59944.7305
         }
       ]
     },
@@ -540,16 +540,12 @@
       "name_ja": "ドル円",
       "category": "fx",
       "unit": "USD/JPY",
-      "value": 160.746,
-      "change": 0.036,
-      "change_pct": 0.02,
-      "week_pct": 0.96,
-      "month_pct": 1.79,
+      "value": 161.095,
+      "change": 0.517,
+      "change_pct": 0.32,
+      "week_pct": 1.14,
+      "month_pct": 1.66,
       "history": [
-        {
-          "date": "2026-10-23",
-          "close": 156.494
-        },
         {
           "date": "2026-10-26",
           "close": 156.83
@@ -664,7 +660,11 @@
         },
         {
           "date": "2026-12-03",
-          "close": 160.746
+          "close": 160.578
+        },
+        {
+          "date": "2026-12-04",
+          "close": 161.095
         }
       ]
     },
@@ -674,16 +674,12 @@
       "name_ja": "ユーロドル",
       "category": "fx",
       "unit": "EUR/USD",
-      "value": 1.0821,
-      "change": -0.0037,
-      "change_pct": -0.34,
-      "week_pct": -1.36,
-      "month_pct": -3.31,
+      "value": 1.0805,
+      "change": -0.0039,
+      "change_pct": -0.36,
+      "week_pct": -1.52,
+      "month_pct": -3.59,
       "history": [
-        {
-          "date": "2026-10-23",
-          "close": 1.1221
-        },
         {
           "date": "2026-10-26",
           "close": 1.1218
@@ -798,7 +794,11 @@
         },
         {
           "date": "2026-12-03",
-          "close": 1.0821
+          "close": 1.0844
+        },
+        {
+          "date": "2026-12-04",
+          "close": 1.0805
         }
       ]
     },
@@ -808,16 +808,12 @@
       "name_ja": "金",
       "category": "commodity",
       "description": "金先物(USD/oz)。ドル安・地政学リスク・インフレヘッジとして機能。",
-      "value": 3757.2,
-      "change": 77.7,
-      "change_pct": 2.11,
-      "week_pct": 6.26,
-      "month_pct": -4.65,
+      "value": 3673.5,
+      "change": -97.3999,
+      "change_pct": -2.58,
+      "week_pct": 0.93,
+      "month_pct": -9.81,
       "history": [
-        {
-          "date": "2026-10-22",
-          "close": 4060.3999
-        },
         {
           "date": "2026-10-23",
           "close": 4007.8999
@@ -932,7 +928,11 @@
         },
         {
           "date": "2026-12-03",
-          "close": 3757.2
+          "close": 3770.8999
+        },
+        {
+          "date": "2026-12-04",
+          "close": 3673.5
         }
       ]
     },
@@ -942,16 +942,12 @@
       "name_ja": "プラチナ",
       "category": "commodity",
       "description": "白金先物(USD/oz)。自動車触媒需要が主。景気敏感で金との比率が参考になる。",
-      "value": 1347.6,
-      "change": 25.1,
-      "change_pct": 1.9,
-      "week_pct": 8.55,
-      "month_pct": -5.92,
+      "value": 1310.6,
+      "change": -44.2001,
+      "change_pct": -3.26,
+      "week_pct": -0.25,
+      "month_pct": -12.69,
       "history": [
-        {
-          "date": "2026-10-22",
-          "close": 1567.5
-        },
         {
           "date": "2026-10-23",
           "close": 1554.2
@@ -1066,7 +1062,11 @@
         },
         {
           "date": "2026-12-03",
-          "close": 1347.6
+          "close": 1354.8
+        },
+        {
+          "date": "2026-12-04",
+          "close": 1310.6
         }
       ]
     },
@@ -1076,16 +1076,12 @@
       "name_ja": "WTI原油",
       "category": "commodity",
       "unit": "USD/bbl",
-      "value": 84.32,
-      "change": -2.67,
-      "change_pct": -3.07,
-      "week_pct": 0.76,
-      "month_pct": -12.25,
+      "value": 82.73,
+      "change": -1.63,
+      "change_pct": -1.93,
+      "week_pct": -0.42,
+      "month_pct": -6.12,
       "history": [
-        {
-          "date": "2026-10-22",
-          "close": 99.47
-        },
         {
           "date": "2026-10-23",
           "close": 103.27
@@ -1200,7 +1196,11 @@
         },
         {
           "date": "2026-12-03",
-          "close": 84.32
+          "close": 84.36
+        },
+        {
+          "date": "2026-12-04",
+          "close": 82.73
         }
       ]
     },
@@ -1210,16 +1210,12 @@
       "name_ja": "ブレント原油",
       "category": "commodity",
       "unit": "USD/bbl",
-      "value": 90.11,
-      "change": -5.22,
-      "change_pct": -5.48,
-      "week_pct": -4.76,
-      "month_pct": -13.02,
+      "value": 91.06,
+      "change": -1.88,
+      "change_pct": -2.02,
+      "week_pct": -4.59,
+      "month_pct": -3.76,
       "history": [
-        {
-          "date": "2026-10-22",
-          "close": 113.17
-        },
         {
           "date": "2026-10-23",
           "close": 116.72
@@ -1334,7 +1330,11 @@
         },
         {
           "date": "2026-12-03",
-          "close": 90.11
+          "close": 92.94
+        },
+        {
+          "date": "2026-12-04",
+          "close": 91.06
         }
       ]
     },
@@ -1344,16 +1344,12 @@
       "name_ja": "天然ガス(Henry Hub)",
       "category": "energy",
       "unit": "USD/MMBtu",
-      "value": 3.688,
-      "change": 0.136,
-      "change_pct": 3.83,
-      "week_pct": 12.82,
-      "month_pct": 27.39,
+      "value": 3.667,
+      "change": 0.008,
+      "change_pct": 0.22,
+      "week_pct": 5.04,
+      "month_pct": 23.93,
       "history": [
-        {
-          "date": "2026-10-22",
-          "close": 2.796
-        },
         {
           "date": "2026-10-23",
           "close": 2.64
@@ -1468,7 +1464,11 @@
         },
         {
           "date": "2026-12-03",
-          "close": 3.688
+          "close": 3.659
+        },
+        {
+          "date": "2026-12-04",
+          "close": 3.667
         }
       ]
     },
@@ -1478,16 +1478,12 @@
       "name_ja": "VIX 恐怖指数",
       "category": "risk",
       "description": "S&P500オプションの30日間予想変動率。20以上で警戒、30以上で高恐怖域。",
-      "value": 18.46,
-      "change": 0.08,
-      "change_pct": 0.44,
-      "week_pct": -31.12,
-      "month_pct": -11.38,
+      "value": 20.19,
+      "change": 1.73,
+      "change_pct": 9.37,
+      "week_pct": -15.2,
+      "month_pct": 21.55,
       "history": [
-        {
-          "date": "2026-10-23",
-          "close": 19.45
-        },
         {
           "date": "2026-10-26",
           "close": 18.39
@@ -1603,6 +1599,10 @@
         {
           "date": "2026-12-03",
           "close": 18.46
+        },
+        {
+          "date": "2026-12-04",
+          "close": 20.19
         }
       ]
     },
@@ -1616,8 +1616,8 @@
       "value": 5.07,
       "change": 0.01,
       "change_pct": 0.2,
-      "week_pct": 4.54,
-      "month_pct": 2.42,
+      "week_pct": 2.63,
+      "month_pct": 3.47,
       "history": [
         {
           "date": "2026-10-20",
@@ -1751,8 +1751,8 @@
       "value": 4.86,
       "change": 0.02,
       "change_pct": 0.41,
-      "week_pct": 5.42,
-      "month_pct": 5.42,
+      "week_pct": 3.62,
+      "month_pct": 6.11,
       "history": [
         {
           "date": "2026-10-20",
