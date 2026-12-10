@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T16:31:54+09:00",
+  "updated_at": "2026-12-10T20:08:35+09:00",
   "portfolio_ids": [
     "inpex",
     "nintendo",
@@ -21,34 +21,34 @@
     "inpex": {
       "wti": 0.224,
       "us10y": 0.131,
-      "usdjpy": 0.241,
+      "usdjpy": 0.242,
       "gold": 0.027,
       "nikkei": 0.355,
       "nasdaq100": -0.009
     },
     "nintendo": {
-      "wti": -0.036,
+      "wti": -0.037,
       "us10y": 0.003,
-      "usdjpy": 0.154,
-      "gold": 0.026,
+      "usdjpy": 0.152,
+      "gold": 0.027,
       "nikkei": 0.383,
-      "nasdaq100": -0.003
+      "nasdaq100": -0.002
     },
     "shift": {
       "wti": 0.027,
       "us10y": -0.016,
-      "usdjpy": 0.039,
-      "gold": 0.087,
+      "usdjpy": 0.038,
+      "gold": 0.088,
       "nikkei": 0.186,
-      "nasdaq100": 0.1
+      "nasdaq100": 0.101
     },
     "nsc": {
       "wti": -0.018,
       "us10y": 0.066,
       "usdjpy": 0.137,
       "gold": 0.071,
-      "nikkei": 0.456,
-      "nasdaq100": -0.002
+      "nikkei": 0.455,
+      "nasdaq100": -0.003
     },
     "mitsui": {
       "wti": 0.09,
@@ -61,7 +61,7 @@
     "gmo_pg": {
       "wti": 0.015,
       "us10y": -0.05,
-      "usdjpy": -0.007,
+      "usdjpy": -0.006,
       "gold": 0.03,
       "nikkei": 0.291,
       "nasdaq100": -0.018
