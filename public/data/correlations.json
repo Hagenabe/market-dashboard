@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T20:08:35+09:00",
+  "updated_at": "2026-12-11T20:56:59+09:00",
   "portfolio_ids": [
     "inpex",
     "nintendo",
@@ -19,60 +19,60 @@
   ],
   "matrix": {
     "inpex": {
-      "wti": 0.224,
+      "wti": 0.226,
       "us10y": 0.131,
-      "usdjpy": 0.242,
-      "gold": 0.027,
-      "nikkei": 0.355,
-      "nasdaq100": -0.009
+      "usdjpy": 0.241,
+      "gold": 0.026,
+      "nikkei": 0.357,
+      "nasdaq100": -0.01
     },
     "nintendo": {
-      "wti": -0.037,
-      "us10y": 0.003,
+      "wti": -0.033,
+      "us10y": -0.003,
       "usdjpy": 0.152,
-      "gold": 0.027,
-      "nikkei": 0.383,
-      "nasdaq100": -0.002
+      "gold": 0.026,
+      "nikkei": 0.385,
+      "nasdaq100": -0.004
     },
     "shift": {
-      "wti": 0.027,
-      "us10y": -0.016,
+      "wti": 0.034,
+      "us10y": -0.017,
       "usdjpy": 0.038,
-      "gold": 0.088,
-      "nikkei": 0.186,
-      "nasdaq100": 0.101
+      "gold": 0.086,
+      "nikkei": 0.192,
+      "nasdaq100": 0.099
     },
     "nsc": {
-      "wti": -0.018,
-      "us10y": 0.066,
+      "wti": -0.014,
+      "us10y": 0.068,
       "usdjpy": 0.137,
       "gold": 0.071,
-      "nikkei": 0.455,
-      "nasdaq100": -0.003
+      "nikkei": 0.457,
+      "nasdaq100": -0.001
     },
     "mitsui": {
-      "wti": 0.09,
+      "wti": 0.093,
       "us10y": 0.078,
       "usdjpy": 0.212,
-      "gold": 0.135,
-      "nikkei": 0.582,
-      "nasdaq100": 0.01
+      "gold": 0.134,
+      "nikkei": 0.583,
+      "nasdaq100": 0.009
     },
     "gmo_pg": {
-      "wti": 0.015,
+      "wti": 0.023,
       "us10y": -0.05,
-      "usdjpy": -0.006,
-      "gold": 0.03,
-      "nikkei": 0.291,
+      "usdjpy": -0.007,
+      "gold": 0.029,
+      "nikkei": 0.297,
       "nasdaq100": -0.018
     },
     "sanix": {
-      "wti": 0.06,
+      "wti": 0.062,
       "us10y": 0.101,
       "usdjpy": 0.195,
-      "gold": 0.029,
+      "gold": 0.028,
       "nikkei": 0.449,
-      "nasdaq100": 0.031
+      "nasdaq100": 0.03
     }
   }
 }
