@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T01:29:25+09:00",
+  "updated_at": "2026-12-16T19:06:37+09:00",
   "stocks": [
     {
       "id": "inpex",
@@ -12,20 +12,12 @@
       ],
       "description": "原油・天然ガス開発。WTI/ブレント原油と強く連動する傾向。",
       "category": "portfolio",
-      "value": 3265.0,
-      "change": -99.0,
-      "change_pct": -2.94,
-      "week_pct": -4.17,
-      "month_pct": -11.04,
+      "value": 3144.0,
+      "change": -84.0,
+      "change_pct": -2.6,
+      "week_pct": -7.72,
+      "month_pct": -14.33,
       "history": [
-        {
-          "date": "2026-10-30",
-          "close": 4065.0
-        },
-        {
-          "date": "2026-11-02",
-          "close": 4054.0
-        },
         {
           "date": "2026-11-04",
           "close": 3884.0
@@ -137,6 +129,14 @@
         {
           "date": "2026-12-14",
           "close": 3265.0
+        },
+        {
+          "date": "2026-12-15",
+          "close": 3228.0
+        },
+        {
+          "date": "2026-12-16",
+          "close": 3144.0
         }
       ]
     },
@@ -151,20 +151,12 @@
       ],
       "description": "海外売上比率が高くドル円の影響を受けやすい。NASDAQ100との連動も参考に。",
       "category": "portfolio",
-      "value": 8548.0,
-      "change": -215.0,
-      "change_pct": -2.45,
-      "week_pct": -4.02,
-      "month_pct": -3.89,
+      "value": 8328.0,
+      "change": -42.0,
+      "change_pct": -0.5,
+      "week_pct": -6.49,
+      "month_pct": -6.36,
       "history": [
-        {
-          "date": "2026-10-30",
-          "close": 8289.0
-        },
-        {
-          "date": "2026-11-02",
-          "close": 8149.0
-        },
         {
           "date": "2026-11-04",
           "close": 8353.0
@@ -276,6 +268,14 @@
         {
           "date": "2026-12-14",
           "close": 8548.0
+        },
+        {
+          "date": "2026-12-15",
+          "close": 8370.0
+        },
+        {
+          "date": "2026-12-16",
+          "close": 8328.0
         }
       ]
     },
@@ -290,20 +290,12 @@
       ],
       "description": "グロース株。米長期金利上昇局面でバリュエーション圧縮リスクあり。",
       "category": "portfolio",
-      "value": 1125.5,
-      "change": -32.5,
-      "change_pct": -2.81,
-      "week_pct": -9.82,
-      "month_pct": 1.76,
+      "value": 1119.5,
+      "change": -31.5,
+      "change_pct": -2.74,
+      "week_pct": -10.3,
+      "month_pct": 1.22,
       "history": [
-        {
-          "date": "2026-10-30",
-          "close": 1122.0
-        },
-        {
-          "date": "2026-11-02",
-          "close": 1092.0
-        },
         {
           "date": "2026-11-04",
           "close": 1080.5
@@ -415,6 +407,14 @@
         {
           "date": "2026-12-14",
           "close": 1125.5
+        },
+        {
+          "date": "2026-12-15",
+          "close": 1151.0
+        },
+        {
+          "date": "2026-12-16",
+          "close": 1119.5
         }
       ]
     },
@@ -429,20 +429,12 @@
       ],
       "description": "素材・景気敏感株。中国需要・原材料費・ドル円が業績に影響。",
       "category": "portfolio",
-      "value": 680.4,
-      "change": 10.4,
-      "change_pct": 1.55,
-      "week_pct": -1.13,
-      "month_pct": -2.11,
+      "value": 670.3,
+      "change": -10.5,
+      "change_pct": -1.54,
+      "week_pct": -2.6,
+      "month_pct": -3.57,
       "history": [
-        {
-          "date": "2026-10-30",
-          "close": 656.5
-        },
-        {
-          "date": "2026-11-02",
-          "close": 657.3
-        },
         {
           "date": "2026-11-04",
           "close": 660.1
@@ -554,6 +546,14 @@
         {
           "date": "2026-12-14",
           "close": 680.4
+        },
+        {
+          "date": "2026-12-15",
+          "close": 680.8
+        },
+        {
+          "date": "2026-12-16",
+          "close": 670.3
         }
       ]
     },
@@ -568,20 +568,12 @@
       ],
       "description": "総合商社。コモディティ全般（資源・エネルギー・金属）と連動。",
       "category": "portfolio",
-      "value": 4611.0,
-      "change": 63.0,
-      "change_pct": 1.39,
-      "week_pct": -0.82,
-      "month_pct": -9.34,
+      "value": 4420.0,
+      "change": -131.0,
+      "change_pct": -2.88,
+      "week_pct": -4.93,
+      "month_pct": -13.09,
       "history": [
-        {
-          "date": "2026-10-30",
-          "close": 5006.0
-        },
-        {
-          "date": "2026-11-02",
-          "close": 4917.0
-        },
         {
           "date": "2026-11-04",
           "close": 4900.0
@@ -693,6 +685,14 @@
         {
           "date": "2026-12-14",
           "close": 4611.0
+        },
+        {
+          "date": "2026-12-15",
+          "close": 4551.0
+        },
+        {
+          "date": "2026-12-16",
+          "close": 4420.0
         }
       ]
     },
@@ -707,20 +707,12 @@
       ],
       "description": "グロース・フィンテック株。金利敏感。NASDAQ100との連動を確認。",
       "category": "portfolio",
-      "value": 7548.0,
-      "change": 337.0,
-      "change_pct": 4.67,
-      "week_pct": -2.98,
-      "month_pct": -7.67,
+      "value": 7538.0,
+      "change": -85.0,
+      "change_pct": -1.12,
+      "week_pct": -3.11,
+      "month_pct": -7.79,
       "history": [
-        {
-          "date": "2026-10-30",
-          "close": 8563.0
-        },
-        {
-          "date": "2026-11-02",
-          "close": 8457.0
-        },
         {
           "date": "2026-11-04",
           "close": 8329.0
@@ -832,6 +824,14 @@
         {
           "date": "2026-12-14",
           "close": 7548.0
+        },
+        {
+          "date": "2026-12-15",
+          "close": 7623.0
+        },
+        {
+          "date": "2026-12-16",
+          "close": 7538.0
         }
       ]
     },
@@ -846,20 +846,12 @@
       ],
       "description": "太陽光・環境事業。エネルギー価格と再エネ普及速度が業績に影響。",
       "category": "portfolio",
-      "value": 213.0,
-      "change": -1.0,
-      "change_pct": -0.47,
-      "week_pct": -0.93,
-      "month_pct": -8.58,
+      "value": 216.0,
+      "change": 3.0,
+      "change_pct": 1.41,
+      "week_pct": 0.47,
+      "month_pct": -7.3,
       "history": [
-        {
-          "date": "2026-10-30",
-          "close": 228.0
-        },
-        {
-          "date": "2026-11-02",
-          "close": 228.0
-        },
         {
           "date": "2026-11-04",
           "close": 229.0
@@ -971,6 +963,14 @@
         {
           "date": "2026-12-14",
           "close": 213.0
+        },
+        {
+          "date": "2026-12-15",
+          "close": 213.0
+        },
+        {
+          "date": "2026-12-16",
+          "close": 216.0
         }
       ]
     }

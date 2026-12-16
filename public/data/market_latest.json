@@ -1,17 +1,21 @@
 {
-  "updated_at": "2026-12-16T01:29:23+09:00",
+  "updated_at": "2026-12-16T19:06:36+09:00",
   "indicators": [
     {
       "id": "sp500",
       "name": "S&P 500",
       "name_ja": "S&P 500",
       "category": "equity",
-      "value": 6964.0898,
-      "change": -20.4902,
-      "change_pct": -0.29,
-      "week_pct": -4.04,
-      "month_pct": -7.9,
+      "value": 6984.5801,
+      "change": -81.5898,
+      "change_pct": -1.15,
+      "week_pct": -3.77,
+      "month_pct": -5.82,
       "history": [
+        {
+          "date": "2026-11-02",
+          "close": 7541.3999
+        },
         {
           "date": "2026-11-03",
           "close": 7568.9199
@@ -127,10 +131,6 @@
         {
           "date": "2026-12-14",
           "close": 6984.5801
-        },
-        {
-          "date": "2026-12-15",
-          "close": 6964.0898
         }
       ]
     },
@@ -139,12 +139,16 @@
       "name": "NASDAQ 100",
       "name_ja": "NASDAQ 100",
       "category": "equity",
-      "value": 26062.8652,
-      "change": 111.2344,
-      "change_pct": 0.43,
-      "week_pct": -2.35,
-      "month_pct": -6.73,
+      "value": 25951.6309,
+      "change": -361.2188,
+      "change_pct": -1.37,
+      "week_pct": -3.35,
+      "month_pct": -4.58,
       "history": [
+        {
+          "date": "2026-11-02",
+          "close": 27989.8203
+        },
         {
           "date": "2026-11-03",
           "close": 28180.2598
@@ -260,10 +264,6 @@
         {
           "date": "2026-12-14",
           "close": 25951.6309
-        },
-        {
-          "date": "2026-12-15",
-          "close": 26062.8652
         }
       ]
     },
@@ -273,12 +273,16 @@
       "name_ja": "全世界株(ACWI)",
       "category": "equity",
       "description": "MSCI ACWI ETF (iShares)。オルカンの背後にあるインデックスの代理指標。",
-      "value": 143.55,
-      "change": -1.44,
-      "change_pct": -0.99,
-      "week_pct": -4.74,
-      "month_pct": -8.04,
+      "value": 144.99,
+      "change": -1.7,
+      "change_pct": -1.16,
+      "week_pct": -3.96,
+      "month_pct": -5.24,
       "history": [
+        {
+          "date": "2026-11-02",
+          "close": 155.84
+        },
         {
           "date": "2026-11-03",
           "close": 155.87
@@ -394,10 +398,6 @@
         {
           "date": "2026-12-14",
           "close": 144.99
-        },
-        {
-          "date": "2026-12-15",
-          "close": 143.55
         }
       ]
     },
@@ -406,16 +406,12 @@
       "name": "Nikkei 225",
       "name_ja": "日経平均",
       "category": "equity",
-      "value": 58683.5586,
-      "change": 1118.9492,
-      "change_pct": 1.94,
-      "week_pct": -1.13,
-      "month_pct": -1.64,
+      "value": 58033.1094,
+      "change": -650.4492,
+      "change_pct": -1.11,
+      "week_pct": -2.23,
+      "month_pct": -2.73,
       "history": [
-        {
-          "date": "2026-10-30",
-          "close": 63290.1094
-        },
         {
           "date": "2026-11-02",
           "close": 63081.8594
@@ -531,6 +527,10 @@
         {
           "date": "2026-12-14",
           "close": 58683.5586
+        },
+        {
+          "date": "2026-12-16",
+          "close": 58033.1094
         }
       ]
     },
@@ -540,16 +540,12 @@
       "name_ja": "ドル円",
       "category": "fx",
       "unit": "USD/JPY",
-      "value": 161.921,
-      "change": 0.511,
-      "change_pct": 0.32,
-      "week_pct": 0.99,
-      "month_pct": 1.28,
+      "value": 162.074,
+      "change": 0.312,
+      "change_pct": 0.19,
+      "week_pct": 0.83,
+      "month_pct": 1.44,
       "history": [
-        {
-          "date": "2026-11-04",
-          "close": 158.469
-        },
         {
           "date": "2026-11-05",
           "close": 158.357
@@ -664,7 +660,11 @@
         },
         {
           "date": "2026-12-15",
-          "close": 161.921
+          "close": 161.762
+        },
+        {
+          "date": "2026-12-16",
+          "close": 162.074
         }
       ]
     },
@@ -674,16 +674,12 @@
       "name_ja": "ユーロドル",
       "category": "fx",
       "unit": "EUR/USD",
-      "value": 1.0756,
-      "change": -0.0029,
-      "change_pct": -0.27,
-      "week_pct": -1.06,
-      "month_pct": -2.66,
+      "value": 1.0725,
+      "change": -0.0018,
+      "change_pct": -0.17,
+      "week_pct": -1.3,
+      "month_pct": -2.72,
       "history": [
-        {
-          "date": "2026-11-04",
-          "close": 1.1207
-        },
         {
           "date": "2026-11-05",
           "close": 1.1235
@@ -798,7 +794,11 @@
         },
         {
           "date": "2026-12-15",
-          "close": 1.0756
+          "close": 1.0743
+        },
+        {
+          "date": "2026-12-16",
+          "close": 1.0725
         }
       ]
     },
@@ -808,16 +808,12 @@
       "name_ja": "金",
       "category": "commodity",
       "description": "金先物(USD/oz)。ドル安・地政学リスク・インフレヘッジとして機能。",
-      "value": 3723.7,
-      "change": 34.0999,
-      "change_pct": 0.92,
-      "week_pct": -1.93,
-      "month_pct": -4.18,
+      "value": 3680.2,
+      "change": -57.9001,
+      "change_pct": -1.55,
+      "week_pct": -3.2,
+      "month_pct": -4.48,
       "history": [
-        {
-          "date": "2026-11-03",
-          "close": 3940.3999
-        },
         {
           "date": "2026-11-04",
           "close": 4073.0
@@ -932,7 +928,11 @@
         },
         {
           "date": "2026-12-15",
-          "close": 3723.7
+          "close": 3738.1001
+        },
+        {
+          "date": "2026-12-16",
+          "close": 3680.2
         }
       ]
     },
@@ -942,16 +942,12 @@
       "name_ja": "プラチナ",
       "category": "commodity",
       "description": "白金先物(USD/oz)。自動車触媒需要が主。景気敏感で金との比率が参考になる。",
-      "value": 1296.2,
-      "change": 31.5,
-      "change_pct": 2.49,
-      "week_pct": -2.5,
-      "month_pct": -12.92,
+      "value": 1264.6,
+      "change": -41.0,
+      "change_pct": -3.14,
+      "week_pct": -6.71,
+      "month_pct": -12.67,
       "history": [
-        {
-          "date": "2026-11-03",
-          "close": 1432.4
-        },
         {
           "date": "2026-11-04",
           "close": 1501.1
@@ -1066,7 +1062,11 @@
         },
         {
           "date": "2026-12-15",
-          "close": 1296.2
+          "close": 1305.6
+        },
+        {
+          "date": "2026-12-16",
+          "close": 1264.6
         }
       ]
     },
@@ -1076,16 +1076,12 @@
       "name_ja": "WTI原油",
       "category": "commodity",
       "unit": "USD/bbl",
-      "value": 75.89,
-      "change": -1.63,
-      "change_pct": -2.1,
-      "week_pct": -7.78,
-      "month_pct": -14.31,
+      "value": 76.5,
+      "change": 0.42,
+      "change_pct": 0.55,
+      "week_pct": -6.72,
+      "month_pct": -10.76,
       "history": [
-        {
-          "date": "2026-11-03",
-          "close": 96.09
-        },
         {
           "date": "2026-11-04",
           "close": 88.12
@@ -1200,7 +1196,11 @@
         },
         {
           "date": "2026-12-15",
-          "close": 75.89
+          "close": 76.08
+        },
+        {
+          "date": "2026-12-16",
+          "close": 76.5
         }
       ]
     },
@@ -1210,16 +1210,12 @@
       "name_ja": "ブレント原油",
       "category": "commodity",
       "unit": "USD/bbl",
-      "value": 81.62,
-      "change": -3.16,
-      "change_pct": -3.73,
-      "week_pct": -10.06,
-      "month_pct": -14.84,
+      "value": 82.36,
+      "change": -0.81,
+      "change_pct": -0.97,
+      "week_pct": -8.18,
+      "month_pct": -10.9,
       "history": [
-        {
-          "date": "2026-11-03",
-          "close": 103.6
-        },
         {
           "date": "2026-11-04",
           "close": 94.62
@@ -1334,7 +1330,11 @@
         },
         {
           "date": "2026-12-15",
-          "close": 81.62
+          "close": 83.17
+        },
+        {
+          "date": "2026-12-16",
+          "close": 82.36
         }
       ]
     },
@@ -1344,16 +1344,12 @@
       "name_ja": "天然ガス(Henry Hub)",
       "category": "energy",
       "unit": "USD/MMBtu",
-      "value": 3.895,
-      "change": -0.044,
-      "change_pct": -1.12,
-      "week_pct": 7.98,
-      "month_pct": 20.59,
+      "value": 3.946,
+      "change": 0.094,
+      "change_pct": 2.44,
+      "week_pct": 8.17,
+      "month_pct": 26.39,
       "history": [
-        {
-          "date": "2026-11-03",
-          "close": 2.895
-        },
         {
           "date": "2026-11-04",
           "close": 2.959
@@ -1468,7 +1464,11 @@
         },
         {
           "date": "2026-12-15",
-          "close": 3.895
+          "close": 3.852
+        },
+        {
+          "date": "2026-12-16",
+          "close": 3.946
         }
       ]
     },
@@ -1478,11 +1478,11 @@
       "name_ja": "VIX 恐怖指数",
       "category": "risk",
       "description": "S&P500オプションの30日間予想変動率。20以上で警戒、30以上で高恐怖域。",
-      "value": 24.64,
-      "change": 0.03,
-      "change_pct": 0.12,
-      "week_pct": 12.87,
-      "month_pct": 27.67,
+      "value": 24.24,
+      "change": -0.37,
+      "change_pct": -1.5,
+      "week_pct": 16.93,
+      "month_pct": 5.81,
       "history": [
         {
           "date": "2026-11-04",
@@ -1601,8 +1601,8 @@
           "close": 24.61
         },
         {
-          "date": "2026-12-15",
-          "close": 24.64
+          "date": "2026-12-16",
+          "close": 24.24
         }
       ]
     },
@@ -1613,16 +1613,12 @@
       "category": "rates",
       "unit": "%",
       "description": "米国長期金利の基準。株式・為替・コモディティすべてに影響。",
-      "value": 4.88,
-      "change": -0.05,
-      "change_pct": -1.01,
-      "week_pct": -2.59,
-      "month_pct": -5.24,
+      "value": 4.86,
+      "change": -0.02,
+      "change_pct": -0.41,
+      "week_pct": -1.22,
+      "month_pct": -5.08,
       "history": [
-        {
-          "date": "2026-10-29",
-          "close": 4.98
-        },
         {
           "date": "2026-10-30",
           "close": 4.94
@@ -1738,6 +1734,10 @@
         {
           "date": "2026-12-11",
           "close": 4.88
+        },
+        {
+          "date": "2026-12-14",
+          "close": 4.86
         }
       ]
     },
@@ -1748,16 +1748,12 @@
       "category": "rates",
       "unit": "%",
       "description": "FRBの政策金利期待を最も反映する指標。",
-      "value": 4.74,
-      "change": -0.04,
-      "change_pct": -0.84,
-      "week_pct": -1.86,
-      "month_pct": -2.87,
+      "value": 4.72,
+      "change": -0.02,
+      "change_pct": -0.42,
+      "week_pct": -1.26,
+      "month_pct": -2.28,
       "history": [
-        {
-          "date": "2026-10-29",
-          "close": 4.61
-        },
         {
           "date": "2026-10-30",
           "close": 4.56
@@ -1873,6 +1869,10 @@
         {
           "date": "2026-12-11",
           "close": 4.74
+        },
+        {
+          "date": "2026-12-14",
+          "close": 4.72
         }
       ]
     },
@@ -1883,16 +1883,12 @@
       "category": "rates",
       "unit": "%",
       "description": "日銀のYCC政策と連動。日米金利差がドル円に直結。",
-      "value": 2.755,
-      "change": -0.295,
-      "change_pct": -9.67,
+      "value": 2.64,
+      "change": -0.115,
+      "change_pct": -4.17,
       "week_pct": 0.0,
       "month_pct": 0.0,
       "history": [
-        {
-          "date": "2024-05-01",
-          "close": 1.07
-        },
         {
           "date": "2024-06-01",
           "close": 1.05
@@ -2008,6 +2004,10 @@
         {
           "date": "2026-10-01",
           "close": 2.755
+        },
+        {
+          "date": "2026-11-01",
+          "close": 2.64
         }
       ]
     },
@@ -2018,8 +2018,8 @@
       "category": "rates",
       "unit": "%",
       "value": 0.14,
-      "change": -0.01,
-      "change_pct": -0.01,
+      "change": 0.0,
+      "change_pct": 0.0,
       "week_pct": 0.0,
       "month_pct": 0.0,
       "history": [],

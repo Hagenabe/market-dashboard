@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T01:29:27+09:00",
+  "updated_at": "2026-12-16T19:06:39+09:00",
   "sectors": [
     {
       "id": "sec_energy",
@@ -8,20 +8,12 @@
       "topix_beta": 1.2,
       "name_ja": "エネルギー",
       "category": "sector",
-      "value": 3265.0,
-      "change": -99.0,
-      "change_pct": -2.94,
-      "week_pct": -4.17,
-      "month_pct": -11.04,
+      "value": 3144.0,
+      "change": -84.0,
+      "change_pct": -2.6,
+      "week_pct": -7.72,
+      "month_pct": -14.33,
       "history": [
-        {
-          "date": "2026-10-30",
-          "close": 4065.0
-        },
-        {
-          "date": "2026-11-02",
-          "close": 4054.0
-        },
         {
           "date": "2026-11-04",
           "close": 3884.0
@@ -133,6 +125,14 @@
         {
           "date": "2026-12-14",
           "close": 3265.0
+        },
+        {
+          "date": "2026-12-15",
+          "close": 3228.0
+        },
+        {
+          "date": "2026-12-16",
+          "close": 3144.0
         }
       ]
     },
@@ -143,20 +143,12 @@
       "topix_beta": 1.3,
       "name_ja": "素材・鉄鋼",
       "category": "sector",
-      "value": 680.4,
-      "change": 10.4,
-      "change_pct": 1.55,
-      "week_pct": -1.13,
-      "month_pct": -2.11,
+      "value": 670.3,
+      "change": -10.5,
+      "change_pct": -1.54,
+      "week_pct": -2.6,
+      "month_pct": -3.57,
       "history": [
-        {
-          "date": "2026-10-30",
-          "close": 656.5
-        },
-        {
-          "date": "2026-11-02",
-          "close": 657.3
-        },
         {
           "date": "2026-11-04",
           "close": 660.1
@@ -268,6 +260,14 @@
         {
           "date": "2026-12-14",
           "close": 680.4
+        },
+        {
+          "date": "2026-12-15",
+          "close": 680.8
+        },
+        {
+          "date": "2026-12-16",
+          "close": 670.3
         }
       ]
     },
@@ -278,20 +278,12 @@
       "topix_beta": 1.1,
       "name_ja": "輸送機器",
       "category": "sector",
-      "value": 3450.0,
-      "change": 85.0,
-      "change_pct": 2.53,
-      "week_pct": 2.43,
-      "month_pct": 0.64,
+      "value": 3319.0,
+      "change": -110.0,
+      "change_pct": -3.21,
+      "week_pct": -1.45,
+      "month_pct": -3.18,
       "history": [
-        {
-          "date": "2026-10-30",
-          "close": 3070.0
-        },
-        {
-          "date": "2026-11-02",
-          "close": 3051.0
-        },
         {
           "date": "2026-11-04",
           "close": 3028.0
@@ -403,6 +395,14 @@
         {
           "date": "2026-12-14",
           "close": 3450.0
+        },
+        {
+          "date": "2026-12-15",
+          "close": 3429.0
+        },
+        {
+          "date": "2026-12-16",
+          "close": 3319.0
         }
       ]
     },
@@ -413,20 +413,12 @@
       "topix_beta": 1.2,
       "name_ja": "電気機器",
       "category": "sector",
-      "value": 4178.0,
-      "change": 87.0,
-      "change_pct": 2.13,
-      "week_pct": -0.52,
-      "month_pct": -3.29,
+      "value": 4020.0,
+      "change": -131.0,
+      "change_pct": -3.16,
+      "week_pct": -4.29,
+      "month_pct": -6.94,
       "history": [
-        {
-          "date": "2026-10-30",
-          "close": 3958.0
-        },
-        {
-          "date": "2026-11-02",
-          "close": 3966.0
-        },
         {
           "date": "2026-11-04",
           "close": 3933.0
@@ -538,6 +530,14 @@
         {
           "date": "2026-12-14",
           "close": 4178.0
+        },
+        {
+          "date": "2026-12-15",
+          "close": 4151.0
+        },
+        {
+          "date": "2026-12-16",
+          "close": 4020.0
         }
       ]
     },
@@ -548,20 +548,12 @@
       "topix_beta": 1.0,
       "name_ja": "銀行・金融",
       "category": "sector",
-      "value": 3031.0,
-      "change": -28.0,
-      "change_pct": -0.92,
-      "week_pct": -4.29,
-      "month_pct": -11.24,
+      "value": 2920.5,
+      "change": -40.0,
+      "change_pct": -1.35,
+      "week_pct": -7.78,
+      "month_pct": -14.48,
       "history": [
-        {
-          "date": "2026-10-30",
-          "close": 3447.0
-        },
-        {
-          "date": "2026-11-02",
-          "close": 3383.0
-        },
         {
           "date": "2026-11-04",
           "close": 3360.0
@@ -673,6 +665,14 @@
         {
           "date": "2026-12-14",
           "close": 3031.0
+        },
+        {
+          "date": "2026-12-15",
+          "close": 2960.5
+        },
+        {
+          "date": "2026-12-16",
+          "close": 2920.5
         }
       ]
     },
@@ -683,20 +683,12 @@
       "topix_beta": 1.1,
       "name_ja": "商社",
       "category": "sector",
-      "value": 5146.0,
-      "change": -3.0,
-      "change_pct": -0.06,
-      "week_pct": -1.98,
-      "month_pct": -3.96,
+      "value": 4946.0,
+      "change": -132.0,
+      "change_pct": -2.6,
+      "week_pct": -5.79,
+      "month_pct": -7.69,
       "history": [
-        {
-          "date": "2026-10-30",
-          "close": 4805.0
-        },
-        {
-          "date": "2026-11-02",
-          "close": 4772.0
-        },
         {
           "date": "2026-11-04",
           "close": 5148.0
@@ -808,6 +800,14 @@
         {
           "date": "2026-12-14",
           "close": 5146.0
+        },
+        {
+          "date": "2026-12-15",
+          "close": 5078.0
+        },
+        {
+          "date": "2026-12-16",
+          "close": 4946.0
         }
       ]
     },
@@ -818,20 +818,12 @@
       "topix_beta": 0.7,
       "name_ja": "医薬品",
       "category": "sector",
-      "value": 7255.0,
-      "change": 153.0,
-      "change_pct": 2.15,
-      "week_pct": 0.43,
-      "month_pct": 4.58,
+      "value": 6858.0,
+      "change": -267.0,
+      "change_pct": -3.75,
+      "week_pct": -5.07,
+      "month_pct": -1.14,
       "history": [
-        {
-          "date": "2026-10-30",
-          "close": 6651.0
-        },
-        {
-          "date": "2026-11-02",
-          "close": 6647.0
-        },
         {
           "date": "2026-11-04",
           "close": 6588.0
@@ -943,6 +935,14 @@
         {
           "date": "2026-12-14",
           "close": 7255.0
+        },
+        {
+          "date": "2026-12-15",
+          "close": 7125.0
+        },
+        {
+          "date": "2026-12-16",
+          "close": 6858.0
         }
       ]
     },
@@ -953,20 +953,12 @@
       "topix_beta": 0.9,
       "name_ja": "不動産",
       "category": "sector",
-      "value": 1575.0,
-      "change": 25.0,
-      "change_pct": 1.61,
-      "week_pct": 2.77,
-      "month_pct": -2.87,
+      "value": 1534.0,
+      "change": -37.5,
+      "change_pct": -2.39,
+      "week_pct": 0.1,
+      "month_pct": -5.4,
       "history": [
-        {
-          "date": "2026-10-30",
-          "close": 1581.0
-        },
-        {
-          "date": "2026-11-02",
-          "close": 1589.0
-        },
         {
           "date": "2026-11-04",
           "close": 1635.0
@@ -1078,6 +1070,14 @@
         {
           "date": "2026-12-14",
           "close": 1575.0
+        },
+        {
+          "date": "2026-12-15",
+          "close": 1571.5
+        },
+        {
+          "date": "2026-12-16",
+          "close": 1534.0
         }
       ]
     },
@@ -1088,20 +1088,12 @@
       "topix_beta": 0.8,
       "name_ja": "小売・消費",
       "category": "sector",
-      "value": 2212.0,
-      "change": 10.0,
-      "change_pct": 0.45,
-      "week_pct": 0.09,
-      "month_pct": -0.72,
+      "value": 2165.5,
+      "change": -48.5,
+      "change_pct": -2.19,
+      "week_pct": -2.01,
+      "month_pct": -2.81,
       "history": [
-        {
-          "date": "2026-10-30",
-          "close": 2127.5
-        },
-        {
-          "date": "2026-11-02",
-          "close": 2145.0
-        },
         {
           "date": "2026-11-04",
           "close": 2160.0
@@ -1213,6 +1205,14 @@
         {
           "date": "2026-12-14",
           "close": 2212.0
+        },
+        {
+          "date": "2026-12-15",
+          "close": 2214.0
+        },
+        {
+          "date": "2026-12-16",
+          "close": 2165.5
         }
       ]
     },
@@ -1223,20 +1223,12 @@
       "topix_beta": 1.3,
       "name_ja": "情報・通信",
       "category": "sector",
-      "value": 3512.0,
-      "change": 194.0,
-      "change_pct": 5.85,
-      "week_pct": 6.42,
-      "month_pct": 2.81,
+      "value": 3766.0,
+      "change": 254.0,
+      "change_pct": 7.23,
+      "week_pct": 14.12,
+      "month_pct": 10.25,
       "history": [
-        {
-          "date": "2026-10-30",
-          "close": 4481.0
-        },
-        {
-          "date": "2026-11-02",
-          "close": 4410.0
-        },
         {
           "date": "2026-11-04",
           "close": 4269.0
@@ -1348,6 +1340,14 @@
         {
           "date": "2026-12-14",
           "close": 3512.0
+        },
+        {
+          "date": "2026-12-15",
+          "close": 3512.0
+        },
+        {
+          "date": "2026-12-16",
+          "close": 3766.0
         }
       ]
     }
