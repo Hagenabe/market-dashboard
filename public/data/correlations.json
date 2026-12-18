@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T12:05:06+09:00",
+  "updated_at": "2026-12-18T10:59:15+09:00",
   "portfolio_ids": [
     "inpex",
     "nintendo",
@@ -19,60 +19,60 @@
   ],
   "matrix": {
     "inpex": {
-      "wti": 0.225,
-      "us10y": 0.127,
+      "wti": 0.228,
+      "us10y": 0.125,
       "usdjpy": 0.239,
-      "gold": 0.033,
-      "nikkei": 0.354,
-      "nasdaq100": -0.011
+      "gold": 0.037,
+      "nikkei": 0.356,
+      "nasdaq100": -0.006
     },
     "nintendo": {
-      "wti": -0.032,
+      "wti": -0.03,
       "us10y": -0.002,
-      "usdjpy": 0.149,
-      "gold": 0.028,
-      "nikkei": 0.385,
-      "nasdaq100": -0.003
+      "usdjpy": 0.147,
+      "gold": 0.031,
+      "nikkei": 0.389,
+      "nasdaq100": 0.001
     },
     "shift": {
-      "wti": 0.03,
-      "us10y": -0.012,
+      "wti": 0.033,
+      "us10y": -0.013,
       "usdjpy": 0.04,
-      "gold": 0.09,
-      "nikkei": 0.194,
-      "nasdaq100": 0.094
+      "gold": 0.094,
+      "nikkei": 0.196,
+      "nasdaq100": 0.1
     },
     "nsc": {
       "wti": -0.013,
-      "us10y": 0.061,
-      "usdjpy": 0.132,
+      "us10y": 0.06,
+      "usdjpy": 0.131,
       "gold": 0.077,
-      "nikkei": 0.457,
-      "nasdaq100": -0.006
+      "nikkei": 0.455,
+      "nasdaq100": -0.007
     },
     "mitsui": {
-      "wti": 0.091,
-      "us10y": 0.077,
-      "usdjpy": 0.209,
-      "gold": 0.137,
-      "nikkei": 0.583,
-      "nasdaq100": 0.005
+      "wti": 0.094,
+      "us10y": 0.075,
+      "usdjpy": 0.208,
+      "gold": 0.14,
+      "nikkei": 0.585,
+      "nasdaq100": 0.008
     },
     "gmo_pg": {
-      "wti": 0.017,
-      "us10y": -0.044,
+      "wti": 0.019,
+      "us10y": -0.045,
       "usdjpy": 0.0,
-      "gold": 0.025,
-      "nikkei": 0.301,
-      "nasdaq100": -0.024
+      "gold": 0.028,
+      "nikkei": 0.303,
+      "nasdaq100": -0.019
     },
     "sanix": {
-      "wti": 0.066,
-      "us10y": 0.095,
+      "wti": 0.065,
+      "us10y": 0.096,
       "usdjpy": 0.191,
-      "gold": 0.03,
-      "nikkei": 0.448,
-      "nasdaq100": 0.032
+      "gold": 0.029,
+      "nikkei": 0.446,
+      "nasdaq100": 0.031
     }
   }
 }
