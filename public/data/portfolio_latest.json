@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T10:59:14+09:00",
+  "updated_at": "2026-12-21T10:53:48+09:00",
   "stocks": [
     {
       "id": "inpex",
@@ -12,16 +12,12 @@
       ],
       "description": "原油・天然ガス開発。WTI/ブレント原油と強く連動する傾向。",
       "category": "portfolio",
-      "value": 3246.0,
-      "change": 28.0,
-      "change_pct": 0.87,
-      "week_pct": -3.51,
-      "month_pct": -6.05,
+      "value": 3314.0,
+      "change": 62.0,
+      "change_pct": 1.91,
+      "week_pct": 1.5,
+      "month_pct": 0.06,
       "history": [
-        {
-          "date": "2026-11-06",
-          "close": 3413.0
-        },
         {
           "date": "2026-11-09",
           "close": 3514.0
@@ -136,7 +132,11 @@
         },
         {
           "date": "2026-12-18",
-          "close": 3246.0
+          "close": 3252.0
+        },
+        {
+          "date": "2026-12-21",
+          "close": 3314.0
         }
       ]
     },
@@ -151,16 +151,12 @@
       ],
       "description": "海外売上比率が高くドル円の影響を受けやすい。NASDAQ100との連動も参考に。",
       "category": "portfolio",
-      "value": 8811.0,
-      "change": 252.0,
-      "change_pct": 2.94,
-      "week_pct": 0.55,
-      "month_pct": -2.12,
+      "value": 9016.0,
+      "change": 16.0,
+      "change_pct": 0.18,
+      "week_pct": 5.47,
+      "month_pct": 2.08,
       "history": [
-        {
-          "date": "2026-11-06",
-          "close": 8178.0
-        },
         {
           "date": "2026-11-09",
           "close": 8606.0
@@ -275,7 +271,11 @@
         },
         {
           "date": "2026-12-18",
-          "close": 8811.0
+          "close": 9000.0
+        },
+        {
+          "date": "2026-12-21",
+          "close": 9016.0
         }
       ]
     },
@@ -290,16 +290,12 @@
       ],
       "description": "グロース株。米長期金利上昇局面でバリュエーション圧縮リスクあり。",
       "category": "portfolio",
-      "value": 1204.5,
-      "change": 12.5,
-      "change_pct": 1.05,
-      "week_pct": 4.02,
-      "month_pct": 17.17,
+      "value": 1295.5,
+      "change": 78.0,
+      "change_pct": 6.41,
+      "week_pct": 15.1,
+      "month_pct": 28.27,
       "history": [
-        {
-          "date": "2026-11-06",
-          "close": 1058.0
-        },
         {
           "date": "2026-11-09",
           "close": 1130.5
@@ -414,7 +410,11 @@
         },
         {
           "date": "2026-12-18",
-          "close": 1204.5
+          "close": 1217.5
+        },
+        {
+          "date": "2026-12-21",
+          "close": 1295.5
         }
       ]
     },
@@ -429,16 +429,12 @@
       ],
       "description": "素材・景気敏感株。中国需要・原材料費・ドル円が業績に影響。",
       "category": "portfolio",
-      "value": 668.2,
-      "change": 0.9,
-      "change_pct": 0.13,
-      "week_pct": -0.27,
-      "month_pct": -3.23,
+      "value": 681.6,
+      "change": 7.9,
+      "change_pct": 1.17,
+      "week_pct": 0.18,
+      "month_pct": 2.19,
       "history": [
-        {
-          "date": "2026-11-06",
-          "close": 656.5
-        },
         {
           "date": "2026-11-09",
           "close": 674.9
@@ -553,7 +549,11 @@
         },
         {
           "date": "2026-12-18",
-          "close": 668.2
+          "close": 673.7
+        },
+        {
+          "date": "2026-12-21",
+          "close": 681.6
         }
       ]
     },
@@ -568,16 +568,12 @@
       ],
       "description": "総合商社。コモディティ全般（資源・エネルギー・金属）と連動。",
       "category": "portfolio",
-      "value": 4543.0,
-      "change": 60.0,
-      "change_pct": 1.34,
-      "week_pct": -0.11,
-      "month_pct": -5.16,
+      "value": 4745.0,
+      "change": 173.0,
+      "change_pct": 3.78,
+      "week_pct": 2.91,
+      "month_pct": 6.01,
       "history": [
-        {
-          "date": "2026-11-06",
-          "close": 4620.0
-        },
         {
           "date": "2026-11-09",
           "close": 4780.0
@@ -692,7 +688,11 @@
         },
         {
           "date": "2026-12-18",
-          "close": 4543.0
+          "close": 4572.0
+        },
+        {
+          "date": "2026-12-21",
+          "close": 4745.0
         }
       ]
     },
@@ -707,16 +707,12 @@
       ],
       "description": "グロース・フィンテック株。金利敏感。NASDAQ100との連動を確認。",
       "category": "portfolio",
-      "value": 7796.0,
-      "change": 48.0,
-      "change_pct": 0.62,
-      "week_pct": 8.11,
-      "month_pct": -5.16,
+      "value": 7983.0,
+      "change": 183.0,
+      "change_pct": 2.35,
+      "week_pct": 5.76,
+      "month_pct": 1.05,
       "history": [
-        {
-          "date": "2026-11-06",
-          "close": 8266.0
-        },
         {
           "date": "2026-11-09",
           "close": 8533.0
@@ -831,7 +827,11 @@
         },
         {
           "date": "2026-12-18",
-          "close": 7796.0
+          "close": 7800.0
+        },
+        {
+          "date": "2026-12-21",
+          "close": 7983.0
         }
       ]
     },
@@ -846,16 +846,12 @@
       ],
       "description": "太陽光・環境事業。エネルギー価格と再エネ普及速度が業績に影響。",
       "category": "portfolio",
-      "value": 215.0,
-      "change": -1.0,
-      "change_pct": -0.46,
-      "week_pct": 0.47,
-      "month_pct": 0.47,
+      "value": 219.0,
+      "change": 3.0,
+      "change_pct": 1.39,
+      "week_pct": 2.82,
+      "month_pct": 7.88,
       "history": [
-        {
-          "date": "2026-11-06",
-          "close": 218.0
-        },
         {
           "date": "2026-11-09",
           "close": 227.0
@@ -970,7 +966,11 @@
         },
         {
           "date": "2026-12-18",
-          "close": 215.0
+          "close": 216.0
+        },
+        {
+          "date": "2026-12-21",
+          "close": 219.0
         }
       ]
     }
