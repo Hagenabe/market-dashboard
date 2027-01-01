@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T12:29:14+09:00",
+  "updated_at": "2027-01-01T12:35:26+09:00",
   "sectors": [
     {
       "id": "sec_energy",
@@ -11,8 +11,8 @@
       "value": 3418.0,
       "change": 31.0,
       "change_pct": 0.92,
-      "week_pct": 2.82,
-      "month_pct": -0.16,
+      "week_pct": 2.64,
+      "month_pct": -0.42,
       "history": [
         {
           "date": "2026-11-18",
@@ -146,8 +146,8 @@
       "value": 735.8,
       "change": 10.8,
       "change_pct": 1.49,
-      "week_pct": 4.22,
-      "month_pct": 4.81,
+      "week_pct": 3.33,
+      "month_pct": 6.02,
       "history": [
         {
           "date": "2026-11-18",
@@ -281,8 +281,8 @@
       "value": 3627.0,
       "change": 73.0,
       "change_pct": 2.05,
-      "week_pct": 2.14,
-      "month_pct": 5.34,
+      "week_pct": 2.46,
+      "month_pct": 6.39,
       "history": [
         {
           "date": "2026-11-18",
@@ -416,8 +416,8 @@
       "value": 4284.0,
       "change": 23.0,
       "change_pct": 0.54,
-      "week_pct": 0.52,
-      "month_pct": -1.04,
+      "week_pct": 0.54,
+      "month_pct": -0.58,
       "history": [
         {
           "date": "2026-11-18",
@@ -551,8 +551,8 @@
       "value": 3100.0,
       "change": 0.0,
       "change_pct": 0.0,
-      "week_pct": 1.27,
-      "month_pct": -5.31,
+      "week_pct": 1.97,
+      "month_pct": -5.92,
       "history": [
         {
           "date": "2026-11-18",
@@ -686,8 +686,8 @@
       "value": 5283.0,
       "change": 91.0,
       "change_pct": 1.75,
-      "week_pct": 4.51,
-      "month_pct": -1.07,
+      "week_pct": 4.61,
+      "month_pct": -0.09,
       "history": [
         {
           "date": "2026-11-18",
@@ -821,8 +821,8 @@
       "value": 7078.0,
       "change": 82.0,
       "change_pct": 1.17,
-      "week_pct": 0.85,
-      "month_pct": -1.24,
+      "week_pct": 1.67,
+      "month_pct": -0.62,
       "history": [
         {
           "date": "2026-11-18",
@@ -956,8 +956,8 @@
       "value": 1659.5,
       "change": 9.5,
       "change_pct": 0.58,
-      "week_pct": 2.34,
-      "month_pct": 8.89,
+      "week_pct": 1.93,
+      "month_pct": 9.65,
       "history": [
         {
           "date": "2026-11-18",
@@ -1091,8 +1091,8 @@
       "value": 2314.5,
       "change": 32.0,
       "change_pct": 1.4,
-      "week_pct": 2.41,
-      "month_pct": 5.47,
+      "week_pct": 2.19,
+      "month_pct": 4.3,
       "history": [
         {
           "date": "2026-11-18",
@@ -1226,8 +1226,8 @@
       "value": 4387.0,
       "change": 10.0,
       "change_pct": 0.23,
-      "week_pct": -2.88,
-      "month_pct": 35.61,
+      "week_pct": -1.17,
+      "month_pct": 39.94,
       "history": [
         {
           "date": "2026-11-18",
